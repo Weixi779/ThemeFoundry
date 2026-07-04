@@ -1,0 +1,34 @@
+{
+  "$extensions": {
+    "themefoundry.theme": {
+      "id": "clearWaterNavy",
+      "mode": "light"
+    }
+  },
+  "color": {
+    "$type": "color",
+    "background": {
+      "primary": { "$value": { "colorSpace": "srgb", "components": [0.9176, 0.9725, 0.9804], "alpha": 1, "hex": "#EAF8FA" } },
+      "secondary": { "$value": { "colorSpace": "srgb", "components": [0.8627, 0.9451, 0.9569], "alpha": 1, "hex": "#DCF1F4" } }
+    },
+    "surface": {
+      "primary": { "$value": { "colorSpace": "srgb", "components": [0.9725, 0.9961, 1], "alpha": 1, "hex": "#F8FEFF" } },
+      "elevated": { "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#FFFFFF" } }
+    },
+    "text": {
+      "primary": { "$value": { "colorSpace": "srgb", "components": [0.051, 0.1333, 0.2314], "alpha": 1, "hex": "#0D223B" } },
+      "secondary": { "$value": { "colorSpace": "srgb", "components": [0.3059, 0.4, 0.4784], "alpha": 1, "hex": "#4E667A" } }
+    },
+    "accent": {
+      "primary": { "$value": { "colorSpace": "srgb", "components": [0.0667, 0.1882, 0.3373], "alpha": 1, "hex": "#113056" } },
+      "secondary": { "$value": { "colorSpace": "srgb", "components": [0.7961, 0.9373, 0.9529], "alpha": 1, "hex": "#CBEFF3" } }
+    },
+    "border": {
+      "primary": { "$value": { "colorSpace": "srgb", "components": [0.6078, 0.7333, 0.7765], "alpha": 1, "hex": "#9BBBC6" } },
+      "secondary": { "$value": { "colorSpace": "srgb", "components": [0.7843, 0.8784, 0.898], "alpha": 1, "hex": "#C8E0E5" } }
+    },
+    "feedback": {
+      "destructive": { "$value": { "colorSpace": "srgb", "components": [0.702, 0.149, 0.1176], "alpha": 1, "hex": "#B3261E" } }
+    }
+  }
+}

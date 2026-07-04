@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "core",
+  "description": "Core cross-project color token contract.",
+  "tokens": [
+    {
+      "path": "color.background.primary",
+      "type": "color",
+      "description": "Default app background color."
+    },
+    {
+      "path": "color.background.secondary",
+      "type": "color",
+      "description": "Secondary app background color."
+    },
+    {
+      "path": "color.surface.primary",
+      "type": "color",
+      "description": "Primary surface or container color."
+    },
+    {
+      "path": "color.surface.elevated",
+      "type": "color",
+      "description": "Elevated surface or container color."
+    },
+    {
+      "path": "color.text.primary",
+      "type": "color",
+      "description": "Primary readable text color."
+    },
+    {
+      "path": "color.text.secondary",
+      "type": "color",
+      "description": "Secondary readable text color."
+    },
+    {
+      "path": "color.accent.primary",
+      "type": "color",
+      "description": "Primary accent color."
+    },
+    {
+      "path": "color.accent.secondary",
+      "type": "color",
+      "description": "Secondary accent color."
+    },
+    {
+      "path": "color.border.primary",
+      "type": "color",
+      "description": "Primary border or divider color."
+    },
+    {
+      "path": "color.border.secondary",
+      "type": "color",
+      "description": "Secondary border or divider color."
+    },
+    {
+      "path": "color.feedback.destructive",
+      "type": "color",
+      "description": "Destructive feedback color."
+    }
+  ]
+}

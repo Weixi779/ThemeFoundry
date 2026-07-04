@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "defaultTheme": "deepSeaMilk",
+  "contracts": [
+    {
+      "id": "core",
+      "path": "contracts/core.contract.json"
+    }
+  ],
+  "themes": [
+    {
+      "id": "deepSeaMilk",
+      "displayName": "Deep Sea Milk",
+      "contracts": ["core"],
+      "modes": {
+        "light": "themes/deep-sea-milk/light.tokens.json",
+        "dark": "themes/deep-sea-milk/dark.tokens.json"
+      }
+    },
+    {
+      "id": "cinderCandy",
+      "displayName": "Cinder Candy",
+      "contracts": ["core"],
+      "modes": {
+        "light": "themes/cinder-candy/light.tokens.json",
+        "dark": "themes/cinder-candy/dark.tokens.json"
+      }
+    },
+    {
+      "id": "wisteriaMatcha",
+      "displayName": "Wisteria Matcha",
+      "contracts": ["core"],
+      "modes": {
+        "light": "themes/wisteria-matcha/light.tokens.json",
+        "dark": "themes/wisteria-matcha/dark.tokens.json"
+      }
+    },
+    {
+      "id": "clearWaterNavy",
+      "displayName": "Clear Water Navy",
+      "contracts": ["core"],
+      "modes": {
+        "light": "themes/clear-water-navy/light.tokens.json",
+        "dark": "themes/clear-water-navy/dark.tokens.json"
+      }
+    }
+  ]
+}
